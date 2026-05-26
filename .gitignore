@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.h5
+*.pt
+*.pth
+*.bin
+
+# Dataset
+data/
+datasets/
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
